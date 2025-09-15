@@ -1,0 +1,2 @@
+# minorproject
+hand_gestutre
